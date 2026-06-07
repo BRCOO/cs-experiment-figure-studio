@@ -1,0 +1,4 @@
+interface:
+  display_name: "CS Experiment Figure Studio"
+  short_description: "Dense CS experiment figures"
+  default_prompt: "Read my CS experiment result directory, infer the research-question structure, and generate a dense multi-panel publication figure with source-data and QA notes."
